@@ -1,0 +1,31 @@
+.inner-title-general-content>p {
+    margin-top: 32px;
+    white-space: pre-line;
+}
+
+.box-content-about-inner-comp-gen {
+    max-width: 815px;
+}
+
+.box-content-about-inner-comp-gen h2 {
+    white-space: pre-line;
+}
+
+#our-process-serv .wrap-our-process-slider::after {
+    content: '';
+    height: 1px;
+    width: 100%;
+    background-color: #fff !important;
+    left: 100%;
+    top: 181px;
+    position: absolute;
+}
+
+.box-title-serv-gen {
+    width: 108%;
+}
+
+.jfb {
+    padding: 0 24px;
+    gap: 24px
+}
